@@ -1,0 +1,26 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Large files (models, datasets)
+*.pkl
+*.h5
+*.joblib
+*.model
+
+# OS files
+.DS_Store
+Thumbs.db
