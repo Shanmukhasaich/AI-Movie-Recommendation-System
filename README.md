@@ -1,9 +1,9 @@
 # 🎬 AI Movie Recommendation System
 
-## AI-Powered Movie Recommendations using Content-Based Filtering
+**AI-Powered Movie Recommendations using Content-Based Filtering**
 
 <p align="center">
-  <img src="./screenshots/mmain.png" alt="AI Movie Recommendation System - Home" width="900">
+  <img src="./screenshots/mmain.png" alt="AI Movie Recommendation System" width="800">
 </p>
 
 <p align="center">
@@ -15,53 +15,61 @@
 
 ---
 
-# 📖 About the Project
+### 📖 About the Project
 
-**AI Movie Recommendation System** is a smart content-based movie recommender built with **Streamlit**. It suggests similar movies using **Cosine Similarity** on genres and displays posters from **TMDB API**.
-
----
-
-# ✨ Features
-
-- ✅ Smart movie search and selection
-- ✅ **Content-based recommendations** (Cosine Similarity)
-- ✅ Beautiful movie posters from TMDB
-- ✅ Clean & modern Streamlit interface
+A smart **content-based movie recommendation system** built with Streamlit. It recommends similar movies using **Cosine Similarity** based on genres and displays high-quality posters using the **TMDB API**.
 
 ---
 
-# 🛠 Tech Stack
+### ✨ Features
 
-| Technology       | Purpose                  |
-|------------------|--------------------------|
-| Python           | Backend                  |
-| Streamlit        | Web Application          |
-| Pandas           | Data Handling            |
-| scikit-learn     | Cosine Similarity        |
-| TMDB API         | Movie Posters            |
+- ✅ Intelligent movie search
+- ✅ Cosine Similarity based recommendations
+- ✅ Real-time movie posters from TMDB
+- ✅ Clean, modern and responsive UI
+- ✅ Fast performance
 
 ---
 
-# 📸 Application Preview
+### 🛠 Tech Stack
 
-## 🏠 Main Interface
+| Technology       | Purpose                    |
+|------------------|----------------------------|
+| Python           | Core Language              |
+| Streamlit        | Web Framework              |
+| Pandas           | Data Processing            |
+| scikit-learn     | Cosine Similarity          |
+| TMDB API         | Movie Posters              |
+
+---
+
+### 📸 Application Preview
+
+**Main Interface**
 <p align="center">
-  <img src="./screenshots/mmain.png" alt="Main Interface" width="900">
+  <img src="./screenshots/mmain.png" alt="Main Interface" width="800">
 </p>
 
-## 📊 Recommendations Output
+**Recommendations Output**
 <p align="center">
-  <img src="./screenshots/moutput.png" alt="Recommendations Output" width="900">
+  <img src="./screenshots/moutput.png" alt="Recommendations Output" width="800">
 </p>
 
 ---
 
-# ⚙️ Installation
+### ⚙️ How to Run
 
 ```bash
+# Clone the repo
 git clone https://github.com/Shanmukhasaich/AI-Movie-Recommendation-System.git
+
+# Go to project folder
 cd AI-Movie-Recommendation-System
+
+# Install dependencies
 pip install -r requirements.txt
+
+# Run the app
 streamlit run app.py
 
 Made with ❤️ by Chakiri Shanmukha Sai
